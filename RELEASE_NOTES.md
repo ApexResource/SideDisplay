@@ -1,5 +1,16 @@
 # Release Notes
 
+## v1.12.0 (2026-12-21)
+
+### New Features
+- Purchases now go through Polar checkout. "My Orders" opens the SideDisplay customer page, where you can find your license key and deactivate a Mac.
+- New "Already purchased? Find my license key" link next to Purchase on the activation screen.
+
+### Improvements
+- Existing Lemon Squeezy licenses carry over automatically — no need to re-enter your key.
+- More reliable trial tracking. You can keep using the trial offline for the time you had left when you were last online.
+- The trial reset label now shows the weekly reset time: next Sunday 00:00 UTC (or January 1, if that comes first).
+
 ## v1.11.1 (2026-10-01)
 
 ### Bug Fixes
